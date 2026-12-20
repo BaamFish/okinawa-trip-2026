@@ -18,7 +18,9 @@ npm run preview
 
 ## 主要內容與來源
 
-唯一主要行程來源：[Google Docs v1.6 Photo Refresh](https://docs.google.com/document/d/1N8ASAmc2JZbwIGBCwwXdeeW64rysBi3X4fRE3a3EMz0/edit)，2026/10/18 經 Google Drive 連接器完整讀取並人工核對。並未修改原文件，也沒有更改其分享權限。
+初版主要行程來源：[Google Docs v1.6 Photo Refresh](https://docs.google.com/document/d/1N8ASAmc2JZbwIGBCwwXdeeW64rysBi3X4fRE3a3EMz0/edit)，2026/10/18 經 Google Drive 連接器完整讀取並人工核對。並未修改原文件，也沒有更改其分享權限。
+
+2026/12/20 更新 v1.7：依旅客確認，新增 12/26（六）17:00 美國村琉球之牛已預約晚餐，並調整夕景及煙火後晚餐安排。網站行程與審閱基準已整合此更新；尚未寫回 Google Docs。
 
 - `src/data/itinerary.json`：四日行程卡片、時間、地點搜尋詞、預約狀態、交通與原文詳細安排。
 - `src/data/source-reviewed.json`：人工審閱過、不含個資的文字基準，用於同步比對。
